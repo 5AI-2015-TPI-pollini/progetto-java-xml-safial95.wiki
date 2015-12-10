@@ -1,4 +1,4 @@
-# What's the weather like ? (non ancora funzionante)
+# What's the weather like ? 
 ## descrizione
 grazie a questa applicazione scritta in java potrai ottenere informazioni riguardanti il tempo atmosferico di un qualsiasi luogo
 
