@@ -12,10 +12,10 @@ brescia , via cremona 12 , 25124
 
 ###output
 tempo atmosferico<br />
-temperatura
+
 
 esempio:
- nuvoloso , 24  gradi celsius
+Plentiful sunshine. High around 10C. Winds light and variable.
 
 
 ##Aspetti tecnici
