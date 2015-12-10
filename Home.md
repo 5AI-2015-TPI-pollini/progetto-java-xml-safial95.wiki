@@ -1,4 +1,5 @@
 # What's the weather like ? 
+![](http://98five.com/wp-content/uploads/2015/11/sun-rain.png)
 ## descrizione
 grazie a questa applicazione scritta in java potrai ottenere informazioni riguardanti il tempo atmosferico di un qualsiasi luogo
 
